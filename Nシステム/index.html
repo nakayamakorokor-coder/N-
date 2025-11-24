@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>HBTI 性格タイプ診断（本格版）</title>
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>HBTI 性格タイプ診断</h1>
+      <p class="subtitle">
+        全16問に答えると、あなたのタイプ（E/I・S/N・T/F・J/P）と運転スタイルの傾向がわかります。
+      </p>
+    </header>
+
+    <main>
+      <form id="hbtiform" class="question-form">
+        <!-- ========= E / I 4問 ========= -->
+        <!-- Q1 -->
+        <section class="question-card">
+          <h2 class="question-title">Q1. 休みの日はどちらかと言えば？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q1" value="E" />
+              <span>人と会ったり、にぎやかな場所に出かけたい</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q1" value="I" />
+              <span>家でゆっくり、一人の時間を大事にしたい</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q2 -->
+        <section class="question-card">
+          <h2 class="question-title">Q2. 初対面の人と話すときは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q2" value="E" />
+              <span>自分から話しかけることが多い</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q2" value="I" />
+              <span>相手から話しかけられるほうが気楽</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q3 -->
+        <section class="question-card">
+          <h2 class="question-title">Q3. 会議や打合せでは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q3" value="E" />
+              <span>思いついたことはその場でどんどん発言したい</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q3" value="I" />
+              <span>一度自分の中で整理してから発言したい</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q4（運転ネタ） -->
+        <section class="question-card">
+          <h2 class="question-title">Q4. 長距離運転のときは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q4" value="E" />
+              <span>同乗者と会話したり、ラジオを大きめに流しているほうが楽しい</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q4" value="I" />
+              <span>一人で静かに運転しているほうが集中できる</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- ========= S / N 4問 ========= -->
+        <!-- Q5 -->
+        <section class="question-card">
+          <h2 class="question-title">Q5. 仕事の進め方として近いのは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q5" value="S" />
+              <span>今ある情報・現実的な事実をもとに動く</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q5" value="N" />
+              <span>直感やひらめき、将来の可能性を重視する</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q6 -->
+        <section class="question-card">
+          <h2 class="question-title">Q6. 説明を聞くときは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q6" value="S" />
+              <span>具体例や手順で話してもらえるとわかりやすい</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q6" value="N" />
+              <span>全体像やコンセプトから話してほしい</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q7（運転ネタ） -->
+        <section class="question-card">
+          <h2 class="question-title">Q7. 初めて行く納入先への運転では？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q7" value="S" />
+              <span>番地・交差点名・曲がるポイントなど具体的に確認したい</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q7" value="N" />
+              <span>「大きい橋を渡って左」「川沿いをずっと進む」などイメージで覚えたい</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q8（運転＋仕事） -->
+        <section class="question-card">
+          <h2 class="question-title">Q8. コースや荷物の組み方を考えるときは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q8" value="S" />
+              <span>距離・時間・積載量など数字ベースで組み立てる</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q8" value="N" />
+              <span>「このコースの未来の形」「全体の流れがスムーズになるイメージ」を重視する</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- ========= T / F 4問 ========= -->
+        <!-- Q9 -->
+        <section class="question-card">
+          <h2 class="question-title">Q9. 決断するときに優先するのは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q9" value="T" />
+              <span>筋が通っているか・論理的に正しいか</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q9" value="F" />
+              <span>人の気持ち・雰囲気・人間関係への影響</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q10 -->
+        <section class="question-card">
+          <h2 class="question-title">Q10. 後輩にアドバイスするときは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q10" value="T" />
+              <span>事実ベースで「どこがどう良くないか」をハッキリ伝える</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q10" value="F" />
+              <span>まず気持ちに寄りそいながら、言い方を柔らかく工夫する</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q11（運転ネタ） -->
+        <section class="question-card">
+          <h2 class="question-title">Q11. 同僚が運転ミスをしたときにまず気になるのは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q11" value="T" />
+              <span>原因・再発防止策・ルールの見直しなど、仕組み面</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q11" value="F" />
+              <span>どれだけ落ち込んでいないか・周りとの関係が悪くならないか</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q12 -->
+        <section class="question-card">
+          <h2 class="question-title">Q12. 注意するときのスタイルは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q12" value="T" />
+              <span>多少きつくなっても、はっきり伝えるほうが親切だと思う</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q12" value="F" />
+              <span>相手を傷つけないように、遠回しでも柔らかく伝えたい</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- ========= J / P 4問 ========= -->
+        <!-- Q13 -->
+        <section class="question-card">
+          <h2 class="question-title">Q13. 1日の動き方はどちらに近い？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q13" value="J" />
+              <span>あらかじめ予定を組んで、その通りに動きたい</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q13" value="P" />
+              <span>その日の流れや状況を見ながら、臨機応変に動きたい</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q14（運転ネタ） -->
+        <section class="question-card">
+          <h2 class="question-title">Q14. コース中に急な配達追加が入ったときは？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q14" value="J" />
+              <span>「予定が崩れるのが少しストレス。どう組み直すか早く決めたい」</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q14" value="P" />
+              <span>「こういうイレギュラーも含めて、パズルゲームみたいで面白い」</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q15 -->
+        <section class="question-card">
+          <h2 class="question-title">Q15. 荷造り・積み込みの準備は？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q15" value="J" />
+              <span>前日や早めの時間から、段取りよく終わらせておきたい</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q15" value="P" />
+              <span>その時々の状況を見て、必要なものから順番に対応したい</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Q16 -->
+        <section class="question-card">
+          <h2 class="question-title">Q16. 事務的な書類（運転日報・報告書など）は？</h2>
+          <div class="options">
+            <label class="radio-option">
+              <input type="radio" name="q16" value="J" />
+              <span>できればその日のうち、決まったタイミングで処理したい</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="q16" value="P" />
+              <span>締め切り前にまとめてやることが多い</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- ボタン類 -->
+        <div class="form-actions">
+          <button type="submit" class="btn primary">診断する</button>
+          <button type="reset" class="btn ghost" id="resetBtn">リセット</button>
+        </div>
+        <p id="errorMessage" class="error-message" aria-live="polite"></p>
+      </form>
+
+      <!-- 結果表示 -->
+      <section id="result" class="result hidden">
+        <h2>診断結果</h2>
+        <p class="result-type">
+          あなたのタイプは <span id="typeCode"></span> です。
+        </p>
+        <div id="typeTitle" class="type-title"></div>
+        <div id="typeDescription" class="type-description"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>※ 簡易版の性格タイプ診断です。安全運転のための参考程度にご利用ください。</p>
+    </footer>
+  </div>
+
+  <script>
+    const form = document.getElementById('hbtiform');
+    const errorMessage = document.getElementById('errorMessage');
+    const resultSection = document.getElementById('result');
+    const typeCodeSpan = document.getElementById('typeCode');
+    const typeTitleDiv = document.getElementById('typeTitle');
+    const typeDescriptionDiv = document.getElementById('typeDescription');
+    const resetBtn = document.getElementById('resetBtn');
+
+    // 16タイプごとのタイトル＆説明
+    const typeDetails = {
+      ESTJ: {
+        title: 'ESTJ：現場を引っぱる責任感のあるリーダータイプ',
+        desc: `
+          ・ルールや手順を大切にし、チームをまとめる力があります。<br>
+          ・段取り良く動くことが得意で、配車やスケジュール管理でも力を発揮しやすいタイプです。<br>
+          ・運転では「安全第一」「時間厳守」をバランスよく意識しやすく、安定した走りを好みます。
+        `
+      },
+      ESFJ: {
+        title: 'ESFJ：面倒見の良いまとめ役タイプ',
+        desc: `
+          ・人の気持ちに敏感で、周囲への気配りが自然にできるタイプです。<br>
+          ・チームの雰囲気づくりや新人フォローなど、縁の下の力持ちとして活躍します。<br>
+          ・運転では、同乗者やお客様への配慮を大切にし、丁寧な対応やあいさつが得意です。
+        `
+      },
+      ESTP: {
+        title: 'ESTP：行動派のトラブルシュータータイプ',
+        desc: `
+          ・状況に応じて素早く判断し、実際に動きながら考えるタイプです。<br>
+          ・予想外のトラブルでも落ち着いて対処しやすく、現場対応力が高いです。<br>
+          ・運転では、瞬時の判断力が高い一方、スピードの出し過ぎには要注意です。
+        `
+      },
+      ESFP: {
+        title: 'ESFP：明るく場を和ませるムードメーカータイプ',
+        desc: `
+          ・人と関わることが好きで、その場を楽しくする雰囲気づくりが得意です。<br>
+          ・変化にも強く、初めての現場や新しいルールにもわりと柔軟に対応できます。<br>
+          ・運転では、同乗者との会話や音楽を楽しみつつも、安全確認を忘れない工夫が鍵になります。
+        `
+      },
+      ISTJ: {
+        title: 'ISTJ：誠実で堅実な職人タイプ',
+        desc: `
+          ・約束・ルール・手順をきちんと守る、信頼されやすいタイプです。<br>
+          ・コツコツ積み重ねる仕事や、正確さが求められる作業に向いています。<br>
+          ・運転では、標識・ルールをしっかり守り、安定した運転で安全性を高めます。
+        `
+      },
+      ISFJ: {
+        title: 'ISFJ：気配り上手なサポータータイプ',
+        desc: `
+          ・控えめながら、周りをよく見て支える縁の下の力持ちです。<br>
+          ・人のクセや好みを覚えたり、細かな配慮が必要な仕事に向いています。<br>
+          ・運転では、同乗者や周囲の状況に気を配り、慎重で丁寧な運転をしやすいタイプです。
+        `
+      },
+      ISTP: {
+        title: 'ISTP：冷静な技術屋タイプ',
+        desc: `
+          ・分析と実務のバランスが良く、機械・道具・作業効率の改善が得意なタイプです。<br>
+          ・状況をよく観察し、必要なときだけ口を出すクールさも持っています。<br>
+          ・運転では、車両の状態や道路状況をよく観察し、無駄のない運転を目指しやすいです。
+        `
+      },
+      ISFP: {
+        title: 'ISFP：やさしくマイペースな職人気質タイプ',
+        desc: `
+          ・自分のペースを大事にしながら、静かに周りを支えるタイプです。<br>
+          ・感覚が鋭く、現場の「やりにくさ」や「危なさ」に気づきやすい面があります。<br>
+          ・運転では、急がされ過ぎるとストレスになりやすいので、余裕を持ったスケジュールが相性◎です。
+        `
+      },
+      ENTJ: {
+        title: 'ENTJ：戦略的な指揮官タイプ',
+        desc: `
+          ・全体最適を考えるのが得意で、仕組みづくり・改善・リーダーシップに力を発揮します。<br>
+          ・数字や結果にこだわりがあり、目標達成に向けてチームを引っぱります。<br>
+          ・運転では、効率の良いルートや段取りを好みますが、無理なスケジュールにならないよう要注意です。
+        `
+      },
+      ENFJ: {
+        title: 'ENFJ：人を育てるリーダータイプ',
+        desc: `
+          ・人の可能性を信じ、育成や指導にやりがいを感じるタイプです。<br>
+          ・チーム全体の雰囲気を大切にしながら、方向性を示していくことが得意です。<br>
+          ・運転では、同乗者や周りの雰囲気を見ながら、安心感のある運転を心がけやすいです。
+        `
+      },
+      ENTP: {
+        title: 'ENTP：アイデア豊富なチャレンジャータイプ',
+        desc: `
+          ・新しい仕組みややり方を考えるのが得意で、変化を楽しめるタイプです。<br>
+          ・議論も好きで、そこからさらに良いアイデアを生み出すことができます。<br>
+          ・運転では、単調なコースより、少し変化のあるルートのほうが退屈しにくいかもしれません。
+        `
+      },
+      ENFP: {
+        title: 'ENFP：人と可能性をつなぐムービーメーカータイプ',
+        desc: `
+          ・人の良いところや可能性を見つけるのが得意で、周りを明るくする存在です。<br>
+          ・新しいことにワクワクしやすく、変化のある仕事にも適応しやすいタイプです。<br>
+          ・運転では、アイデアが浮かびやすい反面、注意散漫にならないよう意識しておくと安心です。
+        `
+      },
+      INTJ: {
+        title: 'INTJ：静かな戦略家タイプ',
+        desc: `
+          ・一歩引いたところから全体を見て、最適な方法を考えることが得意です。<br>
+          ・「もっとこうしたほうが良い」を頭の中で常にシミュレーションしています。<br>
+          ・運転では、コース設計や時間配分など、事前の計画に強みを発揮しやすいです。
+        `
+      },
+      INFJ: {
+        title: 'INFJ：理念と人を大事にする理想家タイプ',
+        desc: `
+          ・「みんなが安心して働ける職場」など、理想の状態を思い描きながら行動します。<br>
+          ・少人数でじっくり話すことを好み、深い信頼関係を築きやすいタイプです。<br>
+          ・運転では、安全面や周りへの影響をよく考え、慎重な運転を心がけやすいです。
+        `
+      },
+      INTP: {
+        title: 'INTP：論理で考える研究者タイプ',
+        desc: `
+          ・「なぜそうなるのか？」を考えるのが好きで、仕組みやルールを分析するのが得意です。<br>
+          ・自分なりのベストなやり方を追求し、改善アイデアも出しやすいタイプです。<br>
+          ・運転では、道順や信号のタイミングなど、細かい最適化を考え出すかもしれません。
+        `
+      },
+      INFP: {
+        title: 'INFP：価値観を大事にするやさしい理想家タイプ',
+        desc: `
+          ・自分の大事にしたい想い・価値観に沿って動くタイプです。<br>
+          ・人の気持ちに共感しやすく、困っている人を放っておけない面があります。<br>
+          ・運転では、周囲とのトラブルを避けたい気持ちが強く、無茶な運転はあまり好みません。
+        `
+      }
+    };
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const totalQuestions = 16;
+      const checkedCount =
+        form.querySelectorAll('input[type="radio"]:checked').length;
+
+      if (checkedCount < totalQuestions) {
+        errorMessage.textContent =
+          'すべての質問（16問）に答えてから「診断する」を押してください。';
+        resultSection.classList.add('hidden');
+        return;
+      }
+
+      errorMessage.textContent = '';
+
+      // スコア集計
+      const scores = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, J: 0, P: 0 };
+
+      for (let i = 1; i <= totalQuestions; i++) {
+        const answer = form.querySelector(`input[name="q${i}"]:checked`).value;
+        scores[answer] += 1;
+      }
+
+      const type =
+        (scores.E >= scores.I ? 'E' : 'I') +
+        (scores.S >= scores.N ? 'S' : 'N') +
+        (scores.T >= scores.F ? 'T' : 'F') +
+        (scores.J >= scores.P ? 'J' : 'P');
+
+      typeCodeSpan.textContent = type;
+
+      const detail = typeDetails[type];
+      if (detail) {
+        typeTitleDiv.textContent = detail.title;
+        typeDescriptionDiv.innerHTML = detail.desc;
+      } else {
+        // 万が一タイプが見つからないときの保険
+        typeTitleDiv.textContent = 'タイプ説明（簡易版）';
+        typeDescriptionDiv.innerHTML = buildFallbackDescription(type);
+      }
+
+      resultSection.classList.remove('hidden');
+      resultSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    resetBtn.addEventListener('click', function () {
+      errorMessage.textContent = '';
+      resultSection.classList.add('hidden');
+    });
+
+    // 予備：タイプごとの詳細がない場合の簡易説明
+    function buildFallbackDescription(type) {
+      const parts = [];
+
+      if (type[0] === 'E') {
+        parts.push('外向（E）：人と関わることでエネルギーがわきやすいタイプ。');
+      } else {
+        parts.push('内向（I）：一人の時間や少人数で落ち着くタイプ。');
+      }
+
+      if (type[1] === 'S') {
+        parts.push('感覚（S）：事実や現実的な情報を大切にする傾向があります。');
+      } else {
+        parts.push('直感（N）：アイデア・可能性・ひらめきを重視する傾向があります。');
+      }
+
+      if (type[2] === 'T') {
+        parts.push('思考（T）：論理・筋の通った判断をしやすいタイプです。');
+      } else {
+        parts.push('感情（F）：人の気持ちや雰囲気を大事にするタイプです。');
+      }
+
+      if (type[3] === 'J') {
+        parts.push('判断（J）：計画的に物事を進めることが得意です。');
+      } else {
+        parts.push('知覚（P）：状況に応じて柔軟に動くことが得意です。');
+      }
+
+      return parts.join('<br>');
+    }
+  </script>
+</body>
+</html>

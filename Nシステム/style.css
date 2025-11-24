@@ -1,0 +1,240 @@
+/* 全体レイアウト */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top, #f8fbff 0, #dde9ff 40%, #c6d4ff 100%);
+  color: #1f2933;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 12px 40px;
+}
+
+/* ヘッダー */
+.app-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  letter-spacing: 0.05em;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+/* 質問フォーム */
+.question-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 質問カード */
+.question-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 18px;
+  padding: 14px 16px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.question-title {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* ラジオボタンをカード風に */
+.options {
+  display: grid;
+  gap: 8px;
+}
+
+.radio-option {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.08s ease,
+    border-color 0.08s ease, background-color 0.08s ease;
+  background-color: #ffffff;
+}
+
+.radio-option input {
+  margin-top: 2px;
+  transform: scale(1.15);
+}
+
+.radio-option span {
+  font-size: 0.95rem;
+}
+
+/* ホバー＆選択時 */
+.radio-option:hover {
+  box-shadow: 0 4px 12px rgba(148, 163, 184, 0.5);
+  transform: translateY(-1px);
+}
+
+.radio-option input:checked + span {
+  font-weight: 600;
+  color: #1d4ed8;
+}
+
+/* form のボタン */
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.btn {
+  border-radius: 999px;
+  border: none;
+  font-size: 1rem;
+  padding: 12px 26px;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.08s ease,
+    background-color 0.08s ease, color 0.08s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 140px;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.5);
+}
+
+.btn.primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.65);
+}
+
+.btn.ghost {
+  background: rgba(255, 255, 255, 0.9);
+  color: #374151;
+  border: 1px solid #cbd5e1;
+}
+
+.btn.ghost:hover {
+  background: #e5edff;
+}
+
+/* エラーメッセージ */
+.error-message {
+  margin-top: 4px;
+  text-align: center;
+  color: #b91c1c;
+  font-size: 0.9rem;
+}
+
+/* 結果表示 */
+.result {
+  margin-top: 22px;
+  padding: 16px 18px;
+  background: #0f172a;
+  color: #e5e7eb;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.6);
+}
+
+.result h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.result-type {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.result-type span {
+  font-weight: 800;
+  font-size: 1.5rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(248, 250, 252, 0.1);
+  border: 1px solid rgba(148, 163, 184, 0.6);
+}
+
+.type-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.type-description {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* フッター */
+.app-footer {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* 汎用 */
+.hidden {
+  display: none;
+}
+
+/* スマホ調整 */
+@media (max-width: 600px) {
+  .app {
+    padding: 16px 8px 28px;
+  }
+
+  .app-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+  }
+
+  .question-card {
+    padding: 12px 12px;
+    border-radius: 16px;
+  }
+
+  .question-title {
+    font-size: 1rem;
+  }
+
+  .radio-option span {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 420px;
+  }
+}
